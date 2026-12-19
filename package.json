@@ -1,0 +1,41 @@
+{
+  "name": "flexbar-reload",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Flexbar / FlexDesigner plugin development watcher: rebuild and reload only the plugin backend through the official host protocol.",
+  "bin": {
+    "flexbar-reload": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.zh-CN.md",
+    "VERIFICATION.md"
+  ],
+  "keywords": [
+    "flexbar",
+    "flexdesigner",
+    "reload",
+    "hot-reload",
+    "plugin",
+    "development"
+  ],
+  "author": "NanQing233",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NanQing233/flexbar-reload.git"
+  },
+  "homepage": "https://github.com/NanQing233/flexbar-reload#readme",
+  "bugs": {
+    "url": "https://github.com/NanQing233/flexbar-reload/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-force-exit"
+  },
+  "devDependencies": {
+    "ws": "^8.18.0"
+  }
+}

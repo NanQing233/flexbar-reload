@@ -1,0 +1,12 @@
+# Node deps
+node_modules/
+
+# npm pack output
+*.tgz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# local runtime logs
+*.log
